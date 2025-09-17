@@ -1,0 +1,8 @@
+{
+    "history_size": 100,
+    "snippets": [
+      { "name": "GitHub", "hotkey": "ctrl+alt+3", "text": "https://github.com/" },
+      { "name": "Email Sig", "hotkey": "ctrl+alt+1", "text": "Thank you,\nJake Pajouhesh}" }
+    ]
+  }
+  
